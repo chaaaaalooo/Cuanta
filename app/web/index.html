@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-tema="palantir">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="cuanta-token" content="__TOKEN__">
+<title>Cuanta</title>
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="temas.css">
+<link rel="stylesheet" href="cuanta.css">
+</head>
+<body>
+<header class="barra">
+  <div class="barra-in">
+    <a class="marca" href="#backtest" aria-label="Cuanta"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><rect x="5.25" y="0" width="1.5" height="20"/><rect x="0" y="11.25" width="12" height="1.5"/><rect x="12" y="8.5" width="8" height="7"/></svg><span>Cuanta</span></a>
+    <nav id="nav">
+      <a href="#terminal">Research</a>
+      <a href="#factores">Factors</a>
+      <a href="#backtest">Backtest</a>
+      <a href="#paper">Paper</a>
+    </nav>
+    <div class="barra-der"></div>
+  </div>
+</header>
+<main id="vista" aria-live="polite"><p class="cargando">Loading…</p></main>
+<footer class="pie">
+  <div class="pie-in">
+    <span id="pie-datos"></span>
+    <span>Analysis software. Not financial advice.</span>
+  </div>
+</footer>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<div id="aviso" class="toast" hidden></div>
+<script src="graficos.js"></script>
+<script src="app.js"></script>
+<script src="terminal.js"></script>
+</body>
+</html>
